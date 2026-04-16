@@ -1,67 +1,123 @@
 const priceData = [
   {
-    brand: "BF 6 MG - Nano",
-    category: "PTC Core",
-    unitRate: 183.52,
+    brand: "Dunhill Light",
+    category: "Cigarretes",
+    unitRate: null,
     rate: 28930,
     wsFiler: 28302,
     wsNonFiler: 28865
   },
   {
-    brand: "BF 10 MG",
-    category: "PTC Core",
-    unitRate: 231.34,
+    brand: "Dunhill Switch",
+    category: "Cigarretes",
+    unitRate: null,
     rate: 31060,
     wsFiler: 30396,
     wsNonFiler: 31000
   },
   {
-    brand: "BF 14 MG",
-    category: "PTC Core",
-    unitRate: 260.13,
+    brand: "Benson & Hedges",
+    category: "Cigarretes",
+    unitRate: null,
     rate: 13750,
     wsFiler: 13432,
     wsNonFiler: 13700
   },
   {
-    brand: "PM 6 MG - Nano",
-    category: "PTC Core",
-    unitRate: 183.52,
+    brand: "Gold Leaf Classic",
+    category: "Cigarretes",
+    unitRate: null,
     rate: 24490,
     wsFiler: 23957,
     wsNonFiler: 24435
   },
   {
-    brand: "PM 10 MG",
-    category: "PTC Core",
-    unitRate: 231.34,
+    brand: "Dunhill Special",
+    category: "Cigarretes",
+    unitRate: null,
     rate: 28990,
     wsFiler: 28321,
     wsNonFiler: 28865
   },
   {
-    brand: "PM 14 MG",
-    category: "PTC Core",
-    unitRate: 260.13,
+    brand: "Capstan by Pall Mall Official",
+    category: "Cigarretes",
+    unitRate: null,
     rate: 12049,
     wsFiler: 11295,
     wsNonFiler: 11520
   },
   {
-    brand: "Water Melon 10",
-    category: "PTC Core",
-    unitRate: 231.34,
+    brand: "Capstan Filter",
+    category: "Cigarretes",
+    unitRate: null,
     rate: 12040,
     wsFiler: 11752,
     wsNonFiler: 11986
   },
   {
-    brand: "Rich Elaichi 10",
-    category: "PTC Core",
-    unitRate: 231.34,
+    brand: "John Player",
+    category: "Cigarretes",
+    unitRate: null,
     rate: 12024.85,
     wsFiler: 11742,
     wsNonFiler: 11976
+  },
+  {
+    brand: "Gold Flake Rothmans",
+    category: "Cigarretes",
+    unitRate: null,
+    rate: 12049,
+    wsFiler: 11295,
+    wsNonFiler: 11520
+  },
+  {
+    brand: "Embassy Filter",
+    category: "Cigarretes",
+    unitRate: null,
+    rate: 12049,
+    wsFiler: 11295,
+    wsNonFiler: 11520
+  },
+  {
+    brand: "Capstan International",
+    category: "Cigarretes",
+    unitRate: null,
+    rate: 9250.1,
+    wsFiler: 9045,
+    wsNonFiler: 9225
+  },
+  {
+    brand: "Capstan by Pall Mall Official Elite",
+    category: "Cigarretes",
+    unitRate: null,
+    rate: 12598,
+    wsFiler: 11765,
+    wsNonFiler: 11999
+  },
+  {
+    brand: "Capstan Select",
+    category: "Cigarretes",
+    unitRate: null,
+    rate: 8000,
+    wsFiler: null,
+    wsNonFiler: null
+  },
+  {
+    brand: "Lucky Strike Berry",
+    category: "Cigarretes",
+    unitRate: null,
+    rate: 11200.2,
+    wsFiler: null,
+    wsNonFiler: null
+  },
+  {
+    brand: "Lucky Strike Mint",
+    category: "Cigarretes",
+    unitRate: null,
+    rate: 11200.2,
+    wsFiler: null,
+    wsNonFiler: null
   },
   {
     brand: "Velo Strawberry Ice 10 MG",
