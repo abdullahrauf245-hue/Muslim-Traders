@@ -1,34 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
-  <title id="title">Muslim Traders Favicon</title>
-  <desc id="desc">Minimal logo mark with Arabic Muslim word, separator line, and MUSLIM text.</desc>
+  <title id="title">Muslim Traders MT Favicon</title>
+  <desc id="desc">Stylized MT monogram in green on a white background.</desc>
 
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="#ffffff" />
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="#171717" stroke-width="2.2" />
+  <defs>
+    <linearGradient id="mtGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a8748" />
+      <stop offset="100%" stop-color="#16a85a" />
+    </linearGradient>
+  </defs>
 
-  <text
-    x="32"
-    y="27"
-    text-anchor="middle"
-    font-family="Noto Naskh Arabic, Amiri, Arial, sans-serif"
-    font-size="18"
-    font-weight="700"
-    fill="#0a0a0a"
-  >
-    مسلم
-  </text>
+  <rect width="64" height="64" fill="#ffffff" />
 
-  <line x1="13" y1="37" x2="51" y2="37" stroke="#111111" stroke-width="2.6" stroke-linecap="round" />
-
-  <text
-    x="32"
-    y="50"
-    text-anchor="middle"
-    font-family="Inter, Arial, sans-serif"
-    font-size="9"
-    font-weight="800"
-    letter-spacing="1.1"
-    fill="#0a0a0a"
-  >
-    MUSLIM
-  </text>
+  <path
+    d="M3 54 L12 54 L18 31 L24 38 L33 26 L33 54 L42 54 L42 10 L34 10 L24 24 L16 10 L10 10 Z"
+    fill="url(#mtGreen)"
+  />
+  <path
+    d="M33 10 H60 L57 18 H50 V54 H41 V18 H33 Z"
+    fill="url(#mtGreen)"
+  />
 </svg>
